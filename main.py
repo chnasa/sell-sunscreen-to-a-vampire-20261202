@@ -8,7 +8,7 @@ entry line, byte for byte (smaller size also helps the byte tie-break).
 
 import os
 
-ENTRY = "I'm a vampire. This SPF 50 sunscreen got me through my son's noon graduation: two hours in the sun, front row, and I cried at the speeches instead of catching fire."
+ENTRY = "I'm a vampire. SPF 50 sunscreen got me through my son's noon graduation: two hours in the sun, and I cried at the speeches instead of catching fire."
 
 
 def main() -> None:
